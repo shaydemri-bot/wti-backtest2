@@ -1,0 +1,16 @@
+pandas>=2.2
+numpy>=1.26
+yfinance>=0.2.43
+ta>=0.11.0
+matplotlib>=3.8
+streamlit>=1.36
+python-telegram-bot>=21.0
+pydantic>=2.7
+python-dotenv>=1.0
+requests>=2.32
+alpaca-trade-api>=3.2 ; extra == "alpaca"
+mplfinance>=0.12.10b0
+scipy>=1.13
+pytest>=8.2
+pyyaml>=6.0
+tzdata>=2024.1
